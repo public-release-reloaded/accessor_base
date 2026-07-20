@@ -12,12 +12,12 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "accessor"
-  "base"
-  "higher_kinded"
-  "ppx_accessor"
-  "ppx_jane"
-  "dune"          {>= "3.17.0"}
+  "accessor" {>= "v0.18~" & < "v0.19~"}
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "higher_kinded" {>= "v0.18~" & < "v0.19~"}
+  "ppx_accessor" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Accessors for Base types, for use with the Accessor library"
